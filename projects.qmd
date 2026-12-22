@@ -1,0 +1,9 @@
+---
+title: "Projects"
+---
+
+A collection of scientific investigations, computational explorations,
+and analytical projects.
+
+This section documents my work in statistics, data science,
+physics, and scientific computing.

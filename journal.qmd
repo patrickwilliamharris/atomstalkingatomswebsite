@@ -1,0 +1,15 @@
+---
+title: "Journal"
+---
+
+Welcome to my intellectual journal.
+
+This is a collection of questions, observations, reflections,
+and explorations inspired by my interests in science,
+mathematics, computation, and the natural world.
+
+Unlike the more structured work in my Projects section,
+these entries are intended to capture ideas as they develop.
+
+Some may evolve into substantial investigations.
+Others may simply document something worth thinking about.

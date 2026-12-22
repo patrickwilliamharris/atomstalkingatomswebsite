@@ -1,0 +1,232 @@
+/* =========================================================
+   ATOMS TALKING ATOMS
+   Website Stylesheet
+
+   Design: Professional | Scientific | Personal
+   ========================================================= */
+
+
+/* ---------------------------------------------------------
+   1. COLOR VARIABLES
+   --------------------------------------------------------- */
+
+:root {
+
+  --midnight: #172A3A;
+  --ivory: #FAF9F6;
+  --charcoal: #273444;
+  --teal: #327C83;
+  --copper: #B67A4F;
+  --muted: #64748B;
+  --border: #E4E7EB;
+
+}
+
+
+/* ---------------------------------------------------------
+   2. GLOBAL STYLING
+   --------------------------------------------------------- */
+
+body {
+
+  background-color: var(--ivory);
+
+  color: var(--charcoal);
+
+  font-family:
+    "Segoe UI",
+    "Helvetica Neue",
+    Arial,
+    sans-serif;
+
+  font-size: 17px;
+
+  line-height: 1.75;
+
+}
+
+
+/* ---------------------------------------------------------
+   3. NAVIGATION BAR
+   --------------------------------------------------------- */
+
+.navbar {
+
+  background-color: var(--midnight) !important;
+
+  border-bottom: 3px solid var(--copper);
+
+  padding-top: 0.8rem;
+
+  padding-bottom: 0.8rem;
+
+}
+
+
+/* Website title */
+
+.navbar-brand {
+
+  font-weight: 600;
+
+  font-size: 1.25rem;
+
+  letter-spacing: 0.4px;
+
+  color: #FFFFFF !important;
+
+}
+
+
+/* Navigation links */
+
+.navbar .nav-link {
+
+  color: #E8EDF2 !important;
+
+  font-weight: 500;
+
+  margin-right: 0.8rem;
+
+  transition: color 0.2s ease;
+
+}
+
+
+/* Navigation hover */
+
+.navbar .nav-link:hover,
+.navbar .nav-link:focus {
+
+  color: #F1C8A6 !important;
+
+}
+
+
+/* ---------------------------------------------------------
+   4. HEADINGS
+   --------------------------------------------------------- */
+
+h1, h2, h3, h4, h5, h6 {
+
+  color: var(--midnight);
+
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  font-weight: 600;
+
+  line-height: 1.3;
+
+}
+
+
+/* Main page titles */
+
+h1 {
+
+  font-size: 2.5rem;
+
+  margin-bottom: 1.5rem;
+
+}
+
+
+/* Section headings */
+
+h2 {
+
+  font
+
+}
+
+
+/* =========================================================
+   13. DARK MODE
+   ========================================================= */
+
+
+/* Dark mode color palette */
+
+body.quarto-dark {
+
+  --midnight: #E3EDF5;
+  --ivory: #151D26;
+  --charcoal: #DCE5ED;
+  --teal: #86CDD0;
+  --copper: #D4A276;
+  --muted: #AAB8C6;
+  --border: #354553;
+
+  background-color: var(--ivory);
+
+  color: var(--charcoal);
+
+  color-scheme: dark;
+
+}
+
+
+/* Dark mode navigation */
+
+body.quarto-dark .navbar {
+
+  background-color: #101820 !important;
+
+  border-bottom-color: var(--copper);
+
+}
+
+
+/* Dark mode headings */
+
+body.quarto-dark h1,
+body.quarto-dark h2,
+body.quarto-dark h3,
+body.quarto-dark h4,
+body.quarto-dark h5,
+body.quarto-dark h6 {
+
+  color: var(--midnight);
+
+}
+
+
+/* Dark mode links */
+
+body.quarto-dark main a {
+
+  color: var(--teal);
+
+}
+
+
+body.quarto-dark main a:hover {
+
+  color: #B8E8E8;
+
+  border-bottom-color: var(--copper);
+
+}
+
+
+/* Dark mode blockquotes */
+
+body.quarto-dark blockquote {
+
+  color: var(--muted);
+
+  border-left-color: var(--copper);
+
+}
+
+
+/* Dark mode code blocks */
+
+body.quarto-dark pre {
+
+  border-color: var(--border);
+
+}

@@ -1,0 +1,12 @@
+# RStudio temporary files
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+
+# Quarto temporary files
+/.quarto/
+**/*.quarto_ipynb
+
+# Quarto default website output
+/_site/

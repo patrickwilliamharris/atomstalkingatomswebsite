@@ -1,0 +1,59 @@
+---
+title: "Atoms Talking Atoms"
+title-block-banner: false
+toc: false
+---
+
+## Welcome
+
+**Exploring science, computation, and the questions that connect them.**
+
+I'm Patrick Harris, a graduate student in Computational and Data
+Science at the University of Utah, with a background in mathematics,
+physics, and technical communication.
+
+Atoms Talking Atoms is my personal space for scientific exploration,
+analytical projects, intellectual curiosity, and reflection.
+
+It's part portfolio, part journal, and part ongoing experiment.
+
+## Exploring Ideas
+
+Science begins with questions.
+
+Some questions lead to structured investigations, statistical models,
+and computational experiments. Others lead to unexpected discoveries
+or simply new ways of thinking about familiar problems.
+
+This website is a place to explore both.
+
+## What You'll Find Here
+
+### Projects
+
+Scientific and computational investigations involving statistics,
+data analysis, visualization, mathematics, and physics.
+
+[Explore Projects](projects.qmd)
+
+### Journal
+
+Questions, observations, reflections, and ideas encountered along
+the way.
+
+Not every exploration needs a definitive conclusion.
+
+[Read the Journal](journal.qmd)
+
+### About
+
+A little more about my background, interests, and ongoing journey
+through science and computation.
+
+TEST CHANGE
+
+[Learn More](about.qmd)
+
+---
+
+*Curiosity is a good place to begin.*
